@@ -1,0 +1,13 @@
+project: hw0_repro_mnist
+
+device: auto   # auto / cpu / cuda
+epochs: 3
+batch_size: 64
+learning_rate: 0.001
+
+seeds: [0, 1, 2, 3, 4]
+
+log_every_steps: 50
+
+# checkpoint: save once at halfway + once at end
+save_halfway: true

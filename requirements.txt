@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+jax
+torch
+torchvision
+PyYAML
+jupyterlab
